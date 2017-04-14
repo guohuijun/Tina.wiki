@@ -1,4 +1,3 @@
-QT打印日志输出到文本
 void myMessageOutput(QtMsgType type, const QMessageLogContext &context, const QString &msg)
 {
     static QMutex mutex;
